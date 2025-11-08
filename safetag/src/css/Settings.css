@@ -1,0 +1,205 @@
+.settings-container {
+  min-height: 100vh;
+  background: 
+    linear-gradient(135deg, rgba(200, 230, 201, 0.4) 0%, rgba(225, 245, 254, 0.3) 100%),
+    linear-gradient(45deg, transparent 30%, rgba(129, 199, 132, 0.15) 30%, rgba(129, 199, 132, 0.15) 70%, transparent 70%),
+    linear-gradient(-45deg, transparent 30%, rgba(144, 202, 249, 0.1) 30%, rgba(144, 202, 249, 0.1) 70%, transparent 70%),
+    #f0f4f8;
+  background-size: 100% 100%, 50px 50px, 50px 50px;
+  background-position: 0 0, 0 0, 25px 25px;
+  font-family: 'Arial', sans-serif;
+  position: relative;
+}
+
+.settings-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 50%, rgba(76, 175, 80, 0.25) 0%, transparent 40%),
+    radial-gradient(circle at 80% 30%, rgba(33, 150, 243, 0.2) 0%, transparent 40%),
+    radial-gradient(circle at 50% 80%, rgba(139, 195, 74, 0.2) 0%, transparent 40%);
+  pointer-events: none;
+  animation: pulse 15s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 0.9; }
+}
+
+.settings-container .header {
+  background: rgba(255, 255, 255, 0.7) !important;
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  padding: 1rem 0;
+  border-bottom: 2px solid rgba(76, 175, 80, 0.2);
+  box-shadow: 0 8px 32px rgba(76, 175, 80, 0.1), 0 2px 8px rgba(0, 0, 0, 0.05);
+  border-radius: 0 0 20px 20px;
+}
+
+.settings-container .header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.settings-container .branding .title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #2e7d32;
+  margin: 0;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 4px rgba(46, 125, 50, 0.1);
+}
+
+.settings-container .branding .subtitle {
+  font-size: 0.8rem;
+  color: #388e3c;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.settings-container .nav-icons {
+  display: flex;
+  gap: 1rem;
+}
+
+.settings-container .nav-icon {
+  width: 50px;
+  height: 50px;
+  background: rgba(76, 175, 80, 0.15);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(76, 175, 80, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1.5rem;
+  color: #2e7d32;
+}
+
+.settings-container .nav-icon:hover {
+  background: rgba(76, 175, 80, 0.25);
+  border-color: rgba(76, 175, 80, 0.35);
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.15);
+}
+
+.settings-container .nav-icon.active {
+  background: rgba(76, 175, 80, 0.3);
+  border-color: rgba(76, 175, 80, 0.4);
+  box-shadow: 0 4px 20px rgba(76, 175, 80, 0.25);
+}
+
+.settings-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 2rem;
+}
+
+/* Card for settings */
+.settings-card {
+  background: rgb(49, 174, 103);
+  padding: 120px;
+  margin-top: 150px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  max-width: 500px;
+  max-height: 50px;
+  width: 100%;
+  text-align: center;
+}
+
+.settings-description {
+  font-size: 20px;
+  margin-top: -60px;
+  color: white;
+  margin-bottom: 2rem;
+}
+
+/* Logout Button */
+.logout-btn {
+  background-color: #059669;
+  color: white;
+  border: none;
+  align-items: center;
+  padding: 15px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.logout-btn:hover {
+  background-color: #047857;
+  transform: scale(1.05);
+}
+
+/* Header */
+.header {
+  background-color: #059669;
+  color: white;
+  margin-bottom: auto;
+  padding: 1rem;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.branding {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  opacity: 0.9;
+}
+
+/* Nav Icons */
+.nav-icons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.nav-icon {
+  background-color: #10b981;
+  padding: 0.75rem;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-icon:hover {
+  background-color: #34d399;
+  transform: scale(1.1);
+}
+
